@@ -156,7 +156,7 @@ Download the Linux tools for your wallet with the following command:
 
 Extract the tar file with the following command:
 
-### tar -xzvf masternoder-qt-linux.tar.gz
+### tar -xzvf masternoder-linux.tar.gz
 
 Type the following command to install the daemon and tools for your wallet:
 
